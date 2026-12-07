@@ -1,0 +1,334 @@
+{
+  "classes": [
+    {
+      "index": 0,
+      "folder_name": "Tomato_Bacterial_spot",
+      "display_name": "Tomato Bacterial Spot",
+      "hindi_name": "टमाटर का जीवाणु धब्बा रोग (Bacterial Spot)",
+      "disease_type": "Bacterial",
+      "is_healthy": false,
+      "description": "Bacterial spot is caused by Xanthomonas bacteria, resulting in dark, water-soaked circular spots on leaves, stems, and fruits.",
+      "hindi_description": "यह ज़ैंथोमोनास बैक्टीरिया के कारण होता है, जिससे पत्तियों और फलों पर काले, पानीदार धब्बे पड़ जाते हैं।",
+      "symptoms": [
+        "Small, dark brown to black circular lesions on leaves",
+        "Yellow halo surrounding the leaf spots",
+        "Leaves turning yellow, drying up, and falling off prematurely"
+      ],
+      "hindi_symptoms": [
+        "पत्तियों पर छोटे, गहरे भूरे या काले गोलाकार धब्बे",
+        "धब्बों के चारों ओर पीले रंग का घेरा (Halo)",
+        "पत्तियां पीली होकर समय से पहले गिरना"
+      ],
+      "prevention": [
+        "Use certified disease-free seeds and transplants.",
+        "Avoid overhead irrigation; use drip or furrow watering to keep foliage dry.",
+        "Apply copper-based bactericides at the earliest appearance of symptoms.",
+        "Practice 2-3 year crop rotation with non-solanaceous crops.",
+        "Sanitize garden tools and stakes regularly."
+      ],
+      "hindi_prevention": [
+        "प्रमाणित रोग-मुक्त बीजों और पौध का उपयोग करें।",
+        "ऊपर से फव्वारे से सिंचाई करने से बचें; टपक (ड्रिप) सिंचाई अपनाएं।",
+        "लक्षण दिखते ही कॉपर आधारित कवकनाशी/जीवाणुनाशी का छिड़काव करें।",
+        "गैर-सोलेनेसी फसलों के साथ 2-3 साल का फसल चक्र अपनाएं।",
+        "खेती के औजारों को नियमित रूप से साफ व सैनिटाइज करें।"
+      ]
+    },
+    {
+      "index": 1,
+      "folder_name": "Tomato_Early_blight",
+      "display_name": "Tomato Early Blight",
+      "hindi_name": "टमाटर का अगेती झुलसा (Early Blight)",
+      "disease_type": "Fungal",
+      "is_healthy": false,
+      "description": "Early blight is caused by the fungus Alternaria solani, producing characteristic 'bullseye' concentric rings on older lower leaves first.",
+      "hindi_description": "अल्टरनेरिया सोलानी कवक के कारण होता है, जो पुरानी निचली पत्तियों पर गोल छल्लों (Bullseye) जैसे धब्बे बनाता है।",
+      "symptoms": [
+        "Concentric target-like rings (bullseye pattern) on older lower foliage",
+        "Yellowing tissue surrounding older spots",
+        "Premature defoliation starting from the bottom of the plant upwards"
+      ],
+      "hindi_symptoms": [
+        "निचली पत्तियों पर गोल छल्लेदार (बैल की आंख जैसे) धब्बे",
+        "धब्बों के आसपास का हिस्सा पीला पड़ना",
+        "पौधे के नीचे से ऊपर की ओर पत्तियों का सूखकर गिरना"
+      ],
+      "prevention": [
+        "Remove and safely destroy lower infected leaves.",
+        "Mulch around plant bases to prevent soil-dwelling fungal spores from splashing onto leaves.",
+        "Ensure adequate plant spacing for good air circulation.",
+        "Apply protective fungicides (such as chlorothalonil or copper fungicides) preventatively.",
+        "Rotate crops away from potatoes and tomatoes for at least 2 years."
+      ],
+      "hindi_prevention": [
+        "संक्रमित निचली पत्तियों को तुरंत तोड़कर नष्ट कर दें।",
+        "मिट्टी के छीटों को रोकने के लिए पौधों की जड़ों में पुआल (मल्च) बिछाएं।",
+        "पौधों के बीच पर्याप्त दूरी रखें ताकि हवा का संचार बना रहे।",
+        "क्लोरोथैलोनिल या कॉपर कवकनाशी का समय पर छिड़काव करें।",
+        "आलू और टमाटर की जगह 2 वर्ष तक अन्य फसलें लगाएं।"
+      ]
+    },
+    {
+      "index": 2,
+      "folder_name": "Tomato_Late_blight",
+      "display_name": "Tomato Late Blight",
+      "hindi_name": "टमाटर का पछेती झुलसा (Late Blight)",
+      "disease_type": "Oomycete / Water Mold",
+      "is_healthy": false,
+      "description": "Late blight is caused by Phytophthora infestans, a devastating pathogen that spreads rapidly in cool, wet weather, causing large gray-green to brown water-soaked lesions.",
+      "hindi_description": "फाइटोफ्थोरा इन्फेस्टन्स नामक रोगजनक से होता है, जो ठंड और नम मौसम में तेजी से पत्तियों को सड़ा देता है।",
+      "symptoms": [
+        "Large, irregular water-soaked spots on leaves that rapidly turn dark brown to purplish-black",
+        "Pale white fungal-like fuzz on the undersides of leaves during humid conditions",
+        "Stems and fruits developing firm, greasy brown lesions"
+      ],
+      "hindi_symptoms": [
+        "पत्तियों पर बड़े, अनियमित गहरे भूरे या काले पानीदार धब्बे",
+        "पत्तियों के निचले हिस्से पर नमी में सफेद फफूंद का दिखना",
+        "तनों और फलों पर सख्त, चिकने भूरे धब्बे पड़ना"
+      ],
+      "prevention": [
+        "Destroy and dispose of all infected plants immediately (do not compost).",
+        "Plant resistant tomato varieties whenever available.",
+        "Avoid planting near potatoes, which can host the same pathogen.",
+        "Apply preventative fungicides before cool, wet periods.",
+        "Keep plant foliage completely dry through drip irrigation."
+      ],
+      "hindi_prevention": [
+        "संक्रमित पौधों को तुरंत उखाड़कर नष्ट करें (खाद के गड्ढे में न डालें)।",
+        "रोग-प्रतिरोधी किस्मों के बीज लगाएं।",
+        "आलू के खेत के पास टमाटर लगाने से बचें।",
+        "ठंडे और नम मौसम से पहले सुरक्षात्मक कवकनाशी का प्रयोग करें।",
+        "पत्तियों को सूखा रखने के लिए केवल जड़ों में पानी दें।"
+      ]
+    },
+    {
+      "index": 3,
+      "folder_name": "Tomato_Leaf_Mold",
+      "display_name": "Tomato Leaf Mold",
+      "hindi_name": "टमाटर का पर्ण फफूंद रोग (Leaf Mold)",
+      "disease_type": "Fungal",
+      "is_healthy": false,
+      "description": "Leaf mold is caused by Passalora fulva, thriving in high relative humidity (above 85%) and moderate temperatures, frequently affecting greenhouse or sheltered crops.",
+      "hindi_description": "पासालोरा फुल्वा कवक द्वारा होता है, विशेषकर उच्च नमी (85% से अधिक) वाले ग्रीनहाउस में।",
+      "symptoms": [
+        "Pale greenish-yellow indistinct spots on the upper leaf surface",
+        "Olive-green to velvety brown velvety mold growth on the corresponding underside",
+        "Infected leaves wither and drop prematurely"
+      ],
+      "hindi_symptoms": [
+        "पत्ती की ऊपरी सतह पर हल्के हरे-पीले धब्बे",
+        "पत्ती की निचली सतह पर जैतून जैसे हरे या मखमली भूरे रंग की फफूंद",
+        "संक्रमित पत्तियां मुरझाकर गिर जाना"
+      ],
+      "prevention": [
+        "Improve ventilation and reduce greenhouse humidity below 80%.",
+        "Provide wide plant spacing and prune suckers to promote air circulation.",
+        "Water at ground level in early morning.",
+        "Apply appropriate bio-fungicides or copper fungicides when symptoms appear."
+      ],
+      "hindi_prevention": [
+        "ग्रीनहाउस में वायु संचार (वेंटिलेशन) बढ़ाएं और नमी को 80% से नीचे रखें।",
+        "पौधों के बीच चौड़ी दूरी रखें और अनावश्यक शाखाओं की छंटाई करें।",
+        "सुबह के समय केवल ज़मीन के पास सिंचाई करें।",
+        "लक्षण दिखने पर कॉपर कवकनाशी या जैविक फफूंदनाशक का छिड़काव करें।"
+      ]
+    },
+    {
+      "index": 4,
+      "folder_name": "Tomato_Septoria_leaf_spot",
+      "display_name": "Tomato Septoria Leaf Spot",
+      "hindi_name": "सेप्टोरिया पर्ण चित्ती (Septoria Leaf Spot)",
+      "disease_type": "Fungal",
+      "is_healthy": false,
+      "description": "Septoria leaf spot is caused by Septoria lycopersici. It is characterized by numerous small circular spots with dark brown margins and gray or tan centers containing tiny black specks.",
+      "hindi_description": "सेप्टोरिया लाइकोपरसिकी कवक से होता है, जिसमें काले किनारों और भूरे केंद्रों वाले अनगिनत छोटे धब्बे बनते हैं।",
+      "symptoms": [
+        "Numerous small circular spots (1-3mm) with gray centers and dark brown margins",
+        "Tiny black specks (pycnidia) visible inside the center of mature lesions",
+        "Leaves severely yellowing and dropping from the bottom up"
+      ],
+      "hindi_symptoms": [
+        "गहरे भूरे किनारों और भूरे केंद्र वाले छोटे गोलाकार धब्बे (1-3 मिमी)",
+        "धब्बों के केंद्र में बारीक काले दाने (पाइक्नीडिया)",
+        "निचली पत्तियां पीली पड़कर तेजी से गिरना"
+      ],
+      "prevention": [
+        "Do not work in the tomato patch when foliage is wet.",
+        "Remove diseased lower leaves promptly.",
+        "Apply organic mulch (straw or wood chips) to prevent rain splash.",
+        "Apply copper-based or bio-fungicide sprays at first sign.",
+        "Practice strict 3-year crop rotation."
+      ],
+      "hindi_prevention": [
+        "गीली पत्तियों पर काम करने या छूने से बचें।",
+        "संक्रमित निचली पत्तियों को तुरंत हटा दें।",
+        "मिट्टी के छींटों को रोकने के लिए पुआल की मल्चिंग करें।",
+        "कॉपर आधारित कवकनाशी का छिड़काव करें।",
+        "3 वर्ष का फसल चक्र अपनाएं।"
+      ]
+    },
+    {
+      "index": 5,
+      "folder_name": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "display_name": "Tomato Spider Mites (Two-Spotted)",
+      "hindi_name": "दो-धब्बेदार लाल मकड़ी (Spider Mites)",
+      "disease_type": "Pest / Arachnid",
+      "is_healthy": false,
+      "description": "Infestation by Tetranychus urticae, tiny sap-sucking pests that cause fine yellow stippling and visible silk webbing under leaves in hot, dry conditions.",
+      "hindi_description": "टेट्रानिकस अर्टिकाई कीटों का हमला है, जो पत्तियों से रस चूसकर महीन जाला बनाते हैं।",
+      "symptoms": [
+        "Fine yellow or white stippling (speckling) across leaf surfaces",
+        "Delicate silk webbing visible on leaf undersides and branch forks",
+        "Leaves turning bronze, curling, and eventually drying out"
+      ],
+      "hindi_symptoms": [
+        "पत्तियों की सतह पर बारीक पीले या सफेद धब्बे (स्टिपलिंग)",
+        "पत्तियों के नीचे बारीक रेशमी जाले दिखना",
+        "पत्तियों का तांबे जैसा रंग होकर सूख जाना"
+      ],
+      "prevention": [
+        "Introduce natural predators like predatory mites (Phytoseiulus persimilis) or ladybugs.",
+        "Spray undersides of leaves with insecticidal soap or neem oil.",
+        "Hose down plants with a strong stream of water to dislodge mites and disrupt webs.",
+        "Avoid excessive nitrogen fertilizers which promote mite outbreaks.",
+        "Keep garden surroundings free of dusty weeds."
+      ],
+      "hindi_prevention": [
+        "नीम के तेल (5ml/लीटर) या कीटनाशक साबुन का पत्तियों के नीचे छिड़काव करें।",
+        "तेज पानी की धार से पत्तियों को धोकर जालों को नष्ट करें।",
+        "अत्यधिक यूरिया/नाइट्रोजन खाद देने से बचें।",
+        "खेत के आसपास के खरपतवारों को साफ रखें।"
+      ]
+    },
+    {
+      "index": 6,
+      "folder_name": "Tomato__Target_Spot",
+      "display_name": "Tomato Target Spot",
+      "hindi_name": "टारगेट स्पॉट रोग (Target Spot)",
+      "disease_type": "Fungal",
+      "is_healthy": false,
+      "description": "Target spot is caused by Corynespora cassiicola, causing pinpoint necrotic spots that expand into circular brown lesions with distinct concentric rings.",
+      "hindi_description": "कोरीनेस्पोरा कवक द्वारा पत्ती पर गोल घेरेदार भूरे धब्बे बनते हैं जो निशाने जैसे दिखते हैं।",
+      "symptoms": [
+        "Brown circular lesions with concentric rings resembling a target board",
+        "Lesions often surrounded by faint yellow halos",
+        "Extensive leaf shedding leading to sun-scalded fruits"
+      ],
+      "hindi_symptoms": [
+        "सटीक निशाने (टारगेट) जैसे छल्लेदार भूरे धब्बे",
+        "धब्बों के आसपास हल्का पीलापन",
+        "पत्तियों का तेजी से गिरना"
+      ],
+      "prevention": [
+        "Maintain adequate plant spacing to allow fast leaf drying.",
+        "Avoid overhead sprinkler irrigation.",
+        "Apply approved preventative fungicides (mancozeb, azoxystrobin, or copper).",
+        "Remove crop debris after harvest and practice crop rotation."
+      ],
+      "hindi_prevention": [
+        "पौधों के बीच पर्याप्त दूरी रखें ताकि पत्तियां जल्दी सूख सकें।",
+        "ऊपर से फव्वारा सिंचाई करने से बचें।",
+        "मैन्कोजेब या कॉपर कवकनाशी का छिड़काव करें।",
+        "फसल कटाई के बाद अवशेषों को खेत से साफ करें।"
+      ]
+    },
+    {
+      "index": 7,
+      "folder_name": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "display_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+      "hindi_name": "टमाटर का पीला पत्ती मरोड़िया वायरस (TYLCV)",
+      "disease_type": "Viral (Begomovirus)",
+      "is_healthy": false,
+      "description": "A severe viral disease transmitted by the whitefly (Bemisia tabaci). It stunts plants and causes leaves to cup upward with pronounced yellow margins.",
+      "hindi_description": "सफेद मक्खी द्वारा फैलने वाला एक गंभीर वायरस है, जिससे पत्तियां ऊपर की ओर मुड़कर पीली हो जाती हैं।",
+      "symptoms": [
+        "Leaves severely stunted, puckered, and cupping upward",
+        "Prominent yellowing (chlorosis) along leaf margins and between veins",
+        "Severe plant stunting and drastic reduction in fruit setting"
+      ],
+      "hindi_symptoms": [
+        "पत्तियों का छोटा होकर नाव के आकार में ऊपर की ओर मुड़ना",
+        "पत्तियों के किनारों और नसों के बीच तेज पीलापन",
+        "पौधे का विकास रुकना और फल न लगना"
+      ],
+      "prevention": [
+        "Control whitefly populations using yellow sticky traps and insect netting (fine mesh).",
+        "Apply neem oil or systemic insecticides to manage whitefly vectors.",
+        "Remove and immediately bag/destroy virus-infected plants to stop transmission.",
+        "Plant certified TYLCV-resistant tomato cultivars.",
+        "Keep the perimeter clean of weed reservoirs."
+      ],
+      "hindi_prevention": [
+        "सफेद मक्खी की रोकथाम के लिए पीले चिपचिपे कार्ड (Yellow Sticky Traps) लगाएं।",
+        "नीम के तेल या इमिडाक्लोप्रिड का छिड़काव करके कीटों को नियंत्रित करें।",
+        "संक्रमित पौधों को तुरंत उखाड़कर नष्ट करें ताकि वायरस आगे न फैले।",
+        "वायरस-प्रतिरोधी किस्मों की बुआई करें।"
+      ]
+    },
+    {
+      "index": 8,
+      "folder_name": "Tomato__Tomato_mosaic_virus",
+      "display_name": "Tomato Mosaic Virus (ToMV)",
+      "hindi_name": "टमाटर का मोज़ेक वायरस (ToMV)",
+      "disease_type": "Viral (Tobamovirus)",
+      "is_healthy": false,
+      "description": "A highly stable, mechanically transmitted virus causing mottled light and dark green mosaic patterns, distorted leaf shapes (shoestringing), and internal fruit browning.",
+      "hindi_description": "यह अत्यधिक संक्रामक वायरस है, जिससे पत्तियों पर हल्के और गहरे हरे रंग के चितकबरे धब्बे बनते हैं।",
+      "symptoms": [
+        "Mottled alternating light and dark green mosaic pattern on leaves",
+        "Distorted, curled, or stringy 'fern-like' leaves (shoestring effect)",
+        "Stunted growth and uneven fruit ripening with brown internal streaks"
+      ],
+      "hindi_symptoms": [
+        "पत्तियों पर हल्के और गहरे हरे रंग का चितकबरा (मोज़ेक) पैटर्न",
+        "पत्तियों का विकृत, सिकुड़ा हुआ और धागे जैसा पतला हो जाना",
+        "पौधे का विकास अवरुद्ध होना"
+      ],
+      "prevention": [
+        "Wash hands with soap and water before handling plants (tobacco users must be especially cautious).",
+        "Disinfect pruning shears and stakes with a 10% trisodium phosphate (TSP) or bleach solution.",
+        "Promptly rogue out and destroy infected plants; do not compost.",
+        "Use certified virus-free seeds and heat-treated seeds."
+      ],
+      "hindi_prevention": [
+        "पौधों को छूने से पहले साबुन-पानी से हाथ अच्छी तरह धोएं।",
+        "छंटाई करने वाले औजारों को 10% ब्लीच घोल से साफ करें।",
+        "संक्रमित पौधों को तुरंत उखाड़कर जला दें या मिट्टी में दबा दें।",
+        "प्रमाणित वायरस-मुक्त बीजों का उपयोग करें।"
+      ]
+    },
+    {
+      "index": 9,
+      "folder_name": "Tomato_healthy",
+      "display_name": "Healthy Tomato Leaf",
+      "hindi_name": "स्वस्थ टमाटर की पत्ती (Healthy Leaf)",
+      "disease_type": "Healthy",
+      "is_healthy": true,
+      "description": "The leaf exhibits normal vibrant green coloration, smooth texture, and healthy venation without visible pathogen signs or pest damage.",
+      "hindi_description": "पत्ती पूरी तरह से सामान्य, हरी, चमकदार और किसी भी बीमारी या कीट से मुक्त है।",
+      "symptoms": [
+        "Uniform, vibrant green pigmentation",
+        "No spots, discoloration, holes, or webbing",
+        "Normal turgidity and well-formed foliage"
+      ],
+      "hindi_symptoms": [
+        "एकसमान हरा और चमकदार रंग",
+        "कोई धब्बा, छेद, पीलापन या जाला नहीं",
+        "स्वस्थ और सामान्य पत्ती संरचना"
+      ],
+      "prevention": [
+        "Continue consistent, balanced watering at the soil level.",
+        "Maintain appropriate N-P-K fertilizer schedules with micronutrients.",
+        "Ensure 6-8 hours of direct daily sunlight.",
+        "Routinely inspect leaves for early signs of pests or disease."
+      ],
+      "hindi_prevention": [
+        "नियमित और संतुलित सिंचाई बनाए रखें।",
+        "उचित मात्रा में संतुलित NPK खाद और सूक्ष्म पोषक तत्व दें।",
+        "पौधों को रोजाना 6-8 घंटे की धूप मिलना सुनिश्चित करें।",
+        "कीट या बीमारी के शुरुआती लक्षणों के लिए नियमित निरीक्षण करते रहें।"
+      ]
+    }
+  ]
+}
